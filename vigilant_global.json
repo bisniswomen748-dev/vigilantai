@@ -1,0 +1,92 @@
+[
+  {
+    "lei_code": "254900XD4WFWSTW55V46",
+    "nama_legal": "TOYOTA MOTOR CORPORATION ADRHEDGED",
+    "status_hukum": "ACTIVE",
+    "negara": "US",
+    "kota": "Bedminster",
+    "kategori_entitas": "FUND",
+    "update_terakhir_gleif": "2026-06-25T07:42:48Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:15"
+  },
+  {
+    "lei_code": "549300KYVNLA5XR0HT53",
+    "nama_legal": "SAMSUNG ELECTRONICS GMBH",
+    "status_hukum": "ACTIVE",
+    "negara": "GB",
+    "kota": "CHERTSEY",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-10-26T11:00:17Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:16"
+  },
+  {
+    "lei_code": "21380068P1DRHMJ8KU70",
+    "nama_legal": "SHELL PLC",
+    "status_hukum": "ACTIVE",
+    "negara": "GB",
+    "kota": "LONDON",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-05-12T08:40:56Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:18"
+  },
+  {
+    "lei_code": "KY37LUS27QQX7BB93L28",
+    "nama_legal": "NESTL\u00c9 S.A.",
+    "status_hukum": "ACTIVE",
+    "negara": "CH",
+    "kota": "VEVEY",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-08-18T16:12:24Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:19"
+  },
+  {
+    "lei_code": "W38RGI023J3WT1HWRP32",
+    "nama_legal": "Siemens Aktiengesellschaft",
+    "status_hukum": "ACTIVE",
+    "negara": "DE",
+    "kota": "M\u00fcnchen",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-09-01T15:35:21Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:21"
+  },
+  {
+    "lei_code": "5493001NTNQJDH60PM02",
+    "nama_legal": "Alibaba Group Holding Limited",
+    "status_hukum": "ACTIVE",
+    "negara": "HK",
+    "kota": "Hong Kong",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-04-28T08:44:17Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:23"
+  },
+  {
+    "lei_code": "549300MKFYEKVRWML317",
+    "nama_legal": "UNILEVER PLC",
+    "status_hukum": "ACTIVE",
+    "negara": "GB",
+    "kota": "LIVERPOOL",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-04-15T12:52:30Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:24"
+  },
+  {
+    "lei_code": "724500Y6DUVHQD6OXN27",
+    "nama_legal": "ASML Holding N.V.",
+    "status_hukum": "ACTIVE",
+    "negara": "NL",
+    "kota": "Veldhoven",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2026-02-10T06:10:40Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:27"
+  },
+  {
+    "lei_code": "529900UTAHSVRYZL0380",
+    "nama_legal": "Novo Nordisk Fonden",
+    "status_hukum": "ACTIVE",
+    "negara": "DK",
+    "kota": "Hellerup",
+    "kategori_entitas": "GENERAL",
+    "update_terakhir_gleif": "2021-11-19T12:22:37Z",
+    "waktu_tarik_sistem": "2026-12-14 07:56:29"
+  }
+]
