@@ -1,0 +1,1137 @@
+[
+  {
+    "ticker": "AAPL",
+    "nama_perusahaan": "Apple Inc.",
+    "cik": "0000320193",
+    "sic_code": "3571",
+    "sektor_industri": "Electronic Computers",
+    "lokasi": "CUPERTINO, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:28",
+    "kompetitor_sejenis": [
+      "DELL"
+    ]
+  },
+  {
+    "ticker": "GOOGL",
+    "nama_perusahaan": "Alphabet Inc.",
+    "cik": "0001652044",
+    "sic_code": "7370",
+    "sektor_industri": "Services-Computer Programming, Data Processing, Etc.",
+    "lokasi": "MOUNTAIN VIEW, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-02",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/xslF345X06/ownership.xml",
+    "waktu_update": "2026-12-14 10:18:29",
+    "kompetitor_sejenis": [
+      "META"
+    ]
+  },
+  {
+    "ticker": "MSFT",
+    "nama_perusahaan": "MICROSOFT CORP",
+    "cik": "0000789019",
+    "sic_code": "7372",
+    "sektor_industri": "Services-Prepackaged Software",
+    "lokasi": "REDMOND, WA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:29",
+    "kompetitor_sejenis": [
+      "ORCL",
+      "CRM"
+    ]
+  },
+  {
+    "ticker": "NVDA",
+    "nama_perusahaan": "NVIDIA CORP",
+    "cik": "0001045810",
+    "sic_code": "3674",
+    "sektor_industri": "Semiconductors & Related Devices",
+    "lokasi": "SANTA CLARA, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml",
+    "waktu_update": "2026-12-14 10:18:30",
+    "kompetitor_sejenis": [
+      "AMD",
+      "INTC"
+    ]
+  },
+  {
+    "ticker": "AMZN",
+    "nama_perusahaan": "AMAZON COM INC",
+    "cik": "0001018724",
+    "sic_code": "5961",
+    "sektor_industri": "Retail-Catalog & Mail-Order Houses",
+    "lokasi": "SEATTLE, WA",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-04",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+    "waktu_update": "2026-12-14 10:18:30",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "META",
+    "nama_perusahaan": "Meta Platforms, Inc.",
+    "cik": "0001326801",
+    "sic_code": "7370",
+    "sektor_industri": "Services-Computer Programming, Data Processing, Etc.",
+    "lokasi": "MENLO PARK, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/xslF345X06/ownership.xml",
+    "waktu_update": "2026-12-14 10:18:31",
+    "kompetitor_sejenis": [
+      "GOOGL"
+    ]
+  },
+  {
+    "ticker": "TSLA",
+    "nama_perusahaan": "Tesla, Inc.",
+    "cik": "0001318605",
+    "sic_code": "3711",
+    "sektor_industri": "Motor Vehicles & Passenger Car Bodies",
+    "lokasi": "AUSTIN, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-08",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/xslF345X06/tm2631517-1_4seq1.xml",
+    "waktu_update": "2026-12-14 10:18:32",
+    "kompetitor_sejenis": [
+      "GM",
+      "F"
+    ]
+  },
+  {
+    "ticker": "LLY",
+    "nama_perusahaan": "ELI LILLY & Co",
+    "cik": "0000059478",
+    "sic_code": "2834",
+    "sektor_industri": "Pharmaceutical Preparations",
+    "lokasi": "INDIANAPOLIS, IN",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-07",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "waktu_update": "2026-12-14 10:18:32",
+    "kompetitor_sejenis": [
+      "JNJ",
+      "ABBV",
+      "MRK",
+      "PFE"
+    ]
+  },
+  {
+    "ticker": "BRK-B",
+    "nama_perusahaan": "BERKSHIRE HATHAWAY INC",
+    "cik": "0001067983",
+    "sic_code": "6331",
+    "sektor_industri": "Fire, Marine & Casualty Insurance",
+    "lokasi": "OMAHA, NE",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-19",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468887/xslF345X06/ownership.xml",
+    "waktu_update": "2026-12-14 10:18:33",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "WMT",
+    "nama_perusahaan": "Walmart Inc.",
+    "cik": "0000104169",
+    "sic_code": "5331",
+    "sektor_industri": "Retail-Variety Stores",
+    "lokasi": "BENTONVILLE, AR",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/104169/000157929926000031/xslF345X06/wk-form4_1796335073.xml",
+    "waktu_update": "2026-12-14 10:18:34",
+    "kompetitor_sejenis": [
+      "COST",
+      "TGT"
+    ]
+  },
+  {
+    "ticker": "JPM",
+    "nama_perusahaan": "JPMORGAN CHASE & CO",
+    "cik": "0000019617",
+    "sic_code": "6021",
+    "sektor_industri": "National Commercial Banks",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "424B2",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/19617/000121390026129005/ea031530301_ex-filingfees.htm",
+    "waktu_update": "2026-12-14 10:18:35",
+    "kompetitor_sejenis": [
+      "BAC",
+      "WFC",
+      "C"
+    ]
+  },
+  {
+    "ticker": "V",
+    "nama_perusahaan": "VISA INC.",
+    "cik": "0001403161",
+    "sic_code": "7389",
+    "sektor_industri": "Services-Business Services, NEC",
+    "lokasi": "SAN FRANCISCO, CA",
+    "laporan_terbaru": "ARS",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1403161/000130817926000455/v015762-ars.pdf",
+    "waktu_update": "2026-12-14 10:18:35",
+    "kompetitor_sejenis": [
+      "MA"
+    ]
+  },
+  {
+    "ticker": "AMD",
+    "nama_perusahaan": "ADVANCED MICRO DEVICES INC",
+    "cik": "0000002488",
+    "sic_code": "3674",
+    "sektor_industri": "Semiconductors & Related Devices",
+    "lokasi": "SANTA CLARA, CA",
+    "laporan_terbaru": "144",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/2488/000195004726012150/xsl144X01/primary_doc.xml",
+    "waktu_update": "2026-12-14 10:18:36",
+    "kompetitor_sejenis": [
+      "NVDA",
+      "INTC"
+    ]
+  },
+  {
+    "ticker": "XOM",
+    "nama_perusahaan": "ExxonMobil Holdings Corp",
+    "cik": "0002115436",
+    "sic_code": "2911",
+    "sektor_industri": "Petroleum Refining",
+    "lokasi": "SPRING, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-30",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000054/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:36",
+    "kompetitor_sejenis": [
+      "CVX",
+      "COP",
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  {
+    "ticker": "JNJ",
+    "nama_perusahaan": "JOHNSON & JOHNSON",
+    "cik": "0000200406",
+    "sic_code": "2834",
+    "sektor_industri": "Pharmaceutical Preparations",
+    "lokasi": "NEW BRUNSWICK, NJ",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000211/xslF345X06/wk-form4_1796937151.xml",
+    "waktu_update": "2026-12-14 10:18:37",
+    "kompetitor_sejenis": [
+      "LLY",
+      "ABBV",
+      "MRK",
+      "PFE"
+    ]
+  },
+  {
+    "ticker": "MA",
+    "nama_perusahaan": "Mastercard Inc",
+    "cik": "0001141391",
+    "sic_code": "7389",
+    "sektor_industri": "Services-Business Services, NEC",
+    "lokasi": "PURCHASE, NY",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-04",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/xslF345X06/wk-form4_1796419142.xml",
+    "waktu_update": "2026-12-14 10:18:38",
+    "kompetitor_sejenis": [
+      "V"
+    ]
+  },
+  {
+    "ticker": "ABBV",
+    "nama_perusahaan": "AbbVie Inc.",
+    "cik": "0001551152",
+    "sic_code": "2834",
+    "sektor_industri": "Pharmaceutical Preparations",
+    "lokasi": "NORTH CHICAGO, IL",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-18",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1551152/000156354526000006/xslF345X06/form4-11182026_051108.xml",
+    "waktu_update": "2026-12-14 10:18:38",
+    "kompetitor_sejenis": [
+      "LLY",
+      "JNJ",
+      "MRK",
+      "PFE"
+    ]
+  },
+  {
+    "ticker": "COST",
+    "nama_perusahaan": "COSTCO WHOLESALE CORP /NEW",
+    "cik": "0000909832",
+    "sic_code": "5331",
+    "sektor_industri": "Retail-Variety Stores",
+    "lokasi": "ISSAQUAH, WA",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm",
+    "waktu_update": "2026-12-14 10:18:39",
+    "kompetitor_sejenis": [
+      "WMT",
+      "TGT"
+    ]
+  },
+  {
+    "ticker": "KO",
+    "nama_perusahaan": "COCA COLA CO",
+    "cik": "0000021344",
+    "sic_code": "2080",
+    "sektor_industri": "Beverages",
+    "lokasi": "ATLANTA, GA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000190/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:40",
+    "kompetitor_sejenis": [
+      "PEP"
+    ]
+  },
+  {
+    "ticker": "CVX",
+    "nama_perusahaan": "CHEVRON CORP",
+    "cik": "0000093410",
+    "sic_code": "2911",
+    "sektor_industri": "Petroleum Refining",
+    "lokasi": "HOUSTON, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-02",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000210/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:40",
+    "kompetitor_sejenis": [
+      "XOM",
+      "COP",
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  {
+    "ticker": "PG",
+    "nama_perusahaan": "PROCTER & GAMBLE Co",
+    "cik": "0000080424",
+    "sic_code": "2840",
+    "sektor_industri": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+    "lokasi": "CINCINNATI, OH",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000290/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:41",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "HD",
+    "nama_perusahaan": "HOME DEPOT, INC.",
+    "cik": "0000354950",
+    "sic_code": "5211",
+    "sektor_industri": "Retail-Lumber & Other Building Materials Dealers",
+    "lokasi": "ATLANTA, GA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-25",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/xslF345X06/wk-form4_1795641486.xml",
+    "waktu_update": "2026-12-14 10:18:42",
+    "kompetitor_sejenis": [
+      "LOW"
+    ]
+  },
+  {
+    "ticker": "MRK",
+    "nama_perusahaan": "Merck & Co., Inc.",
+    "cik": "0000310158",
+    "sic_code": "2834",
+    "sektor_industri": "Pharmaceutical Preparations",
+    "lokasi": "RAHWAY, NJ",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-04",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
+    "waktu_update": "2026-12-14 10:18:43",
+    "kompetitor_sejenis": [
+      "LLY",
+      "JNJ",
+      "ABBV",
+      "PFE"
+    ]
+  },
+  {
+    "ticker": "GE",
+    "nama_perusahaan": "GENERAL ELECTRIC CO",
+    "cik": "0000040545",
+    "sic_code": "3600",
+    "sektor_industri": "Electronic & Other Electrical Equipment (No Computer Equip)",
+    "lokasi": "EVENDALE, OH",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/40545/000120524726000012/xslF345X06/wk-form4_1796990665.xml",
+    "waktu_update": "2026-12-14 10:18:43",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "UNH",
+    "nama_perusahaan": "UNITEDHEALTH GROUP INC",
+    "cik": "0000731766",
+    "sic_code": "6324",
+    "sektor_industri": "Hospital & Medical Service Plans",
+    "lokasi": "EDEN PRAIRIE, MN",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-23",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml",
+    "waktu_update": "2026-12-14 10:18:44",
+    "kompetitor_sejenis": [
+      "ELV",
+      "CI",
+      "HUM"
+    ]
+  },
+  {
+    "ticker": "BAC",
+    "nama_perusahaan": "BANK OF AMERICA CORP /DE/",
+    "cik": "0000070858",
+    "sic_code": "6021",
+    "sektor_industri": "National Commercial Banks",
+    "lokasi": "CHARLOTTE, NC",
+    "laporan_terbaru": "424B2",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/70858/000191870426039095/form424b2.htm",
+    "waktu_update": "2026-12-14 10:18:45",
+    "kompetitor_sejenis": [
+      "JPM",
+      "WFC",
+      "C"
+    ]
+  },
+  {
+    "ticker": "INTC",
+    "nama_perusahaan": "INTEL CORP",
+    "cik": "0000050863",
+    "sic_code": "3674",
+    "sektor_industri": "Semiconductors & Related Devices",
+    "lokasi": "SANTA CLARA, CA",
+    "laporan_terbaru": "13F-HR",
+    "tanggal_lapor": "2026-11-16",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000197/xslForm13F_X02/primary_doc.xml",
+    "waktu_update": "2026-12-14 10:18:46",
+    "kompetitor_sejenis": [
+      "NVDA",
+      "AMD"
+    ]
+  },
+  {
+    "ticker": "ORCL",
+    "nama_perusahaan": "ORACLE CORP",
+    "cik": "0001341439",
+    "sic_code": "7372",
+    "sektor_industri": "Services-Prepackaged Software",
+    "lokasi": "AUSTIN, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-08",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:18:47",
+    "kompetitor_sejenis": [
+      "MSFT",
+      "CRM"
+    ]
+  },
+  {
+    "ticker": "TMO",
+    "nama_perusahaan": "THERMO FISHER SCIENTIFIC INC.",
+    "cik": "0000097745",
+    "sic_code": "3829",
+    "sektor_industri": "Measuring & Controlling Devices, NEC",
+    "lokasi": "WALTHAM, MA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/xslF345X06/wk-form4_1796853947.xml",
+    "waktu_update": "2026-12-14 10:18:47",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "MS",
+    "nama_perusahaan": "MORGAN STANLEY",
+    "cik": "0000895421",
+    "sic_code": "6211",
+    "sektor_industri": "Security Brokers, Dealers & Flotation Companies",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "424B2",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/895421/000183988226060032/ms20209_424b2-41358.htm",
+    "waktu_update": "2026-12-14 10:18:48",
+    "kompetitor_sejenis": [
+      "GS"
+    ]
+  },
+  {
+    "ticker": "CAT",
+    "nama_perusahaan": "CATERPILLAR INC",
+    "cik": "0000018230",
+    "sic_code": "3531",
+    "sektor_industri": "Construction Machinery & Equip",
+    "lokasi": "IRVING, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-30",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/18230/000110465926132719/xslF345X06/tm2630771-3_4seq1.xml",
+    "waktu_update": "2026-12-14 10:18:50",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "IBM",
+    "nama_perusahaan": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "cik": "0000051143",
+    "sic_code": "3570",
+    "sektor_industri": "Computer & office Equipment",
+    "lokasi": "ARMONK, NY",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/51143/000187541526000006/xslF345X06/primarydocument.xml",
+    "waktu_update": "2026-12-14 10:18:50",
+    "kompetitor_sejenis": [
+      "HPQ"
+    ]
+  },
+  {
+    "ticker": "NFLX",
+    "nama_perusahaan": "NETFLIX INC",
+    "cik": "0001065280",
+    "sic_code": "7841",
+    "sektor_industri": "Services-Video Tape Rental",
+    "lokasi": "LOS GATOS, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-02",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml",
+    "waktu_update": "2026-12-14 10:18:51",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "WFC",
+    "nama_perusahaan": "WELLS FARGO & COMPANY/MN",
+    "cik": "0000072971",
+    "sic_code": "6021",
+    "sektor_industri": "National Commercial Banks",
+    "lokasi": "SAN FRANCISCO, CA",
+    "laporan_terbaru": "424B2",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/72971/000183988226060101/r11330wfc_424b2-41398.htm",
+    "waktu_update": "2026-12-14 10:18:53",
+    "kompetitor_sejenis": [
+      "JPM",
+      "BAC",
+      "C"
+    ]
+  },
+  {
+    "ticker": "GS",
+    "nama_perusahaan": "GOLDMAN SACHS GROUP INC",
+    "cik": "0000886982",
+    "sic_code": "6211",
+    "sektor_industri": "Security Brokers, Dealers & Flotation Companies",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "424B2",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/886982/000119312526494668/sx5ca068_prelim.htm",
+    "waktu_update": "2026-12-14 10:18:54",
+    "kompetitor_sejenis": [
+      "MS"
+    ]
+  },
+  {
+    "ticker": "DIS",
+    "nama_perusahaan": "Walt Disney Co",
+    "cik": "0001744489",
+    "sic_code": "7990",
+    "sektor_industri": "Services-Miscellaneous Amusement & Recreation",
+    "lokasi": "BURBANK, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-08",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026077977/xslF345X06/wk-form4_1796771342.xml",
+    "waktu_update": "2026-12-14 10:18:54",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "DELL",
+    "nama_perusahaan": "Dell Technologies Inc.",
+    "cik": "0001571996",
+    "sic_code": "3571",
+    "sektor_industri": "Electronic Computers",
+    "lokasi": "ROUND ROCK, TX",
+    "laporan_terbaru": "144",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1571996/000195917326008751/xsl144X01/primary_doc.xml",
+    "waktu_update": "2026-12-14 10:18:55",
+    "kompetitor_sejenis": [
+      "AAPL"
+    ]
+  },
+  {
+    "ticker": "AXP",
+    "nama_perusahaan": "AMERICAN EXPRESS CO",
+    "cik": "0000004962",
+    "sic_code": "6199",
+    "sektor_industri": "Finance Services",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000450/axp-20261209.htm",
+    "waktu_update": "2026-12-14 10:18:56",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "VZ",
+    "nama_perusahaan": "VERIZON COMMUNICATIONS INC",
+    "cik": "0000732712",
+    "sic_code": "4813",
+    "sektor_industri": "Telephone Communications (No Radiotelephone)",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-04",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/732712/000195002726000059/xslF345X06/wk-form4_1796413446.xml",
+    "waktu_update": "2026-12-14 10:18:56",
+    "kompetitor_sejenis": [
+      "T"
+    ]
+  },
+  {
+    "ticker": "MCD",
+    "nama_perusahaan": "MCDONALDS CORP",
+    "cik": "0000063908",
+    "sic_code": "5812",
+    "sektor_industri": "Retail-Eating  Places",
+    "lokasi": "CHICAGO, IL",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-11-17",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/63908/000110465926129050/tm2630018d1_8k.htm",
+    "waktu_update": "2026-12-14 10:18:57",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "C",
+    "nama_perusahaan": "CITIGROUP INC",
+    "cik": "0000831001",
+    "sic_code": "6021",
+    "sektor_industri": "National Commercial Banks",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "424B2",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/831001/000095010326019174/dp258504_exfilingfees.htm",
+    "waktu_update": "2026-12-14 10:18:58",
+    "kompetitor_sejenis": [
+      "JPM",
+      "BAC",
+      "WFC"
+    ]
+  },
+  {
+    "ticker": "PEP",
+    "nama_perusahaan": "PEPSICO INC",
+    "cik": "0000077476",
+    "sic_code": "2080",
+    "sektor_industri": "Beverages",
+    "lokasi": "PURCHASE, NY",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077072/xslF345X06/wk-form4_1796331867.xml",
+    "waktu_update": "2026-12-14 10:18:58",
+    "kompetitor_sejenis": [
+      "KO"
+    ]
+  },
+  {
+    "ticker": "DE",
+    "nama_perusahaan": "DEERE & CO",
+    "cik": "0000315189",
+    "sic_code": "3523",
+    "sektor_industri": "Farm Machinery & Equipment",
+    "lokasi": "MOLINE, IL",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/315189/000195314726000002/xslF345X06/form4-12112026_101249.xml",
+    "waktu_update": "2026-12-14 10:18:59",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "PFE",
+    "nama_perusahaan": "PFIZER INC",
+    "cik": "0000078003",
+    "sic_code": "2834",
+    "sektor_industri": "Pharmaceutical Preparations",
+    "lokasi": "NEW YORK, NY",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-01",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/78003/000122520826009250/xslF345X06/doc4.xml",
+    "waktu_update": "2026-12-14 10:19:00",
+    "kompetitor_sejenis": [
+      "LLY",
+      "JNJ",
+      "ABBV",
+      "MRK"
+    ]
+  },
+  {
+    "ticker": "COP",
+    "nama_perusahaan": "CONOCOPHILLIPS",
+    "cik": "0001163165",
+    "sic_code": "2911",
+    "sektor_industri": "Petroleum Refining",
+    "lokasi": "HOUSTON, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-04",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/xslF345X06/ownership.xml",
+    "waktu_update": "2026-12-14 10:19:00",
+    "kompetitor_sejenis": [
+      "XOM",
+      "CVX",
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  {
+    "ticker": "T",
+    "nama_perusahaan": "AT&T INC.",
+    "cik": "0000732717",
+    "sic_code": "4813",
+    "sektor_industri": "Telephone Communications (No Radiotelephone)",
+    "lokasi": "DALLAS, TX",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm",
+    "waktu_update": "2026-12-14 10:19:01",
+    "kompetitor_sejenis": [
+      "VZ"
+    ]
+  },
+  {
+    "ticker": "CRM",
+    "nama_perusahaan": "Salesforce, Inc.",
+    "cik": "0001108524",
+    "sic_code": "7372",
+    "sektor_industri": "Services-Prepackaged Software",
+    "lokasi": "SAN FRANCISCO, CA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:19:01",
+    "kompetitor_sejenis": [
+      "MSFT",
+      "ORCL"
+    ]
+  },
+  {
+    "ticker": "LOW",
+    "nama_perusahaan": "LOWES COMPANIES INC",
+    "cik": "0000060667",
+    "sic_code": "5211",
+    "sektor_industri": "Retail-Lumber & Other Building Materials Dealers",
+    "lokasi": "MOORESVILLE, NC",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000136/low-20261209.htm",
+    "waktu_update": "2026-12-14 10:19:02",
+    "kompetitor_sejenis": [
+      "HD"
+    ]
+  },
+  {
+    "ticker": "BA",
+    "nama_perusahaan": "BOEING CO",
+    "cik": "0000012927",
+    "sic_code": "3721",
+    "sektor_industri": "Aircraft",
+    "lokasi": "ARLINGTON, VA",
+    "laporan_terbaru": "3",
+    "tanggal_lapor": "2026-12-08",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009530/xslF345X06/doc3.xml",
+    "waktu_update": "2026-12-14 10:19:03",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "SBUX",
+    "nama_perusahaan": "STARBUCKS CORP",
+    "cik": "0000829224",
+    "sic_code": "5810",
+    "sektor_industri": "Retail-Eating & Drinking Places",
+    "lokasi": "SEATTLE, WA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000197/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:19:03",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "MCK",
+    "nama_perusahaan": "MCKESSON CORP",
+    "cik": "0000927653",
+    "sic_code": "5122",
+    "sektor_industri": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+    "lokasi": "IRVING, TX",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/mck-20261130.htm",
+    "waktu_update": "2026-12-14 10:19:04",
+    "kompetitor_sejenis": [
+      "COR",
+      "CAH"
+    ]
+  },
+  {
+    "ticker": "CVS",
+    "nama_perusahaan": "CVS HEALTH Corp",
+    "cik": "0000064803",
+    "sic_code": "5912",
+    "sektor_industri": "Retail-Drug Stores and Proprietary Stores",
+    "lokasi": "WOONSOCKET, RI",
+    "laporan_terbaru": "4/A",
+    "tanggal_lapor": "2026-12-08",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000149/xslF345X06/form4a.xml",
+    "waktu_update": "2026-12-14 10:19:05",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "MPC",
+    "nama_perusahaan": "Marathon Petroleum Corp",
+    "cik": "0001510295",
+    "sic_code": "2911",
+    "sektor_industri": "Petroleum Refining",
+    "lokasi": "FINDLAY, OH",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-17",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526465560/xslF345X06/ownership.xml",
+    "waktu_update": "2026-12-14 10:19:05",
+    "kompetitor_sejenis": [
+      "XOM",
+      "CVX",
+      "COP",
+      "VLO",
+      "PSX"
+    ]
+  },
+  {
+    "ticker": "UPS",
+    "nama_perusahaan": "UNITED PARCEL SERVICE INC",
+    "cik": "0001090727",
+    "sic_code": "4210",
+    "sektor_industri": "Trucking & Courier Services (No Air)",
+    "lokasi": "ATLANTA, GA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-06",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1090727/000122520826008757/xslF345X06/doc4.xml",
+    "waktu_update": "2026-12-14 10:19:06",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "VLO",
+    "nama_perusahaan": "VALERO ENERGY CORP/TX",
+    "cik": "0001035002",
+    "sic_code": "2911",
+    "sektor_industri": "Petroleum Refining",
+    "lokasi": "SAN ANTONIO, TX",
+    "laporan_terbaru": "3",
+    "tanggal_lapor": "2026-11-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026069541/xslF345X06/wk-form3_1793740772.xml",
+    "waktu_update": "2026-12-14 10:19:06",
+    "kompetitor_sejenis": [
+      "XOM",
+      "CVX",
+      "COP",
+      "MPC",
+      "PSX"
+    ]
+  },
+  {
+    "ticker": "PSX",
+    "nama_perusahaan": "Phillips 66",
+    "cik": "0001534701",
+    "sic_code": "2911",
+    "sektor_industri": "Petroleum Refining",
+    "lokasi": "HOUSTON, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1534701/000185321226000018/xslF345X06/ownership.xml",
+    "waktu_update": "2026-12-14 10:19:07",
+    "kompetitor_sejenis": [
+      "XOM",
+      "CVX",
+      "COP",
+      "MPC",
+      "VLO"
+    ]
+  },
+  {
+    "ticker": "CMCSA",
+    "nama_perusahaan": "COMCAST CORP",
+    "cik": "0001166691",
+    "sic_code": "4841",
+    "sektor_industri": "Cable & Other Pay Television Services",
+    "lokasi": "PHILADELPHIA, PA",
+    "laporan_terbaru": "144",
+    "tanggal_lapor": "2026-12-09",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1166691/000196858226001243/xsl144X01/primary_doc.xml",
+    "waktu_update": "2026-12-14 10:19:08",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "ELV",
+    "nama_perusahaan": "Elevance Health, Inc.",
+    "cik": "0001156039",
+    "sic_code": "6324",
+    "sektor_industri": "Hospital & Medical Service Plans",
+    "lokasi": "INDIANAPOLIS, IN",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/elv-20261209.htm",
+    "waktu_update": "2026-12-14 10:19:08",
+    "kompetitor_sejenis": [
+      "UNH",
+      "CI",
+      "HUM"
+    ]
+  },
+  {
+    "ticker": "TGT",
+    "nama_perusahaan": "TARGET CORP",
+    "cik": "0000027419",
+    "sic_code": "5331",
+    "sektor_industri": "Retail-Variety Stores",
+    "lokasi": "MINNEAPOLIS, MN",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/27419/000211040126000019/xslF345X06/wk-form4_1796937530.xml",
+    "waktu_update": "2026-12-14 10:19:09",
+    "kompetitor_sejenis": [
+      "WMT",
+      "COST"
+    ]
+  },
+  {
+    "ticker": "EOG",
+    "nama_perusahaan": "EOG RESOURCES INC",
+    "cik": "0000821189",
+    "sic_code": "1311",
+    "sektor_industri": "Crude Petroleum & Natural Gas",
+    "lokasi": "HOUSTON, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-19",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000229/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:19:10",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "HON",
+    "nama_perusahaan": "HONEYWELL INTERNATIONAL INC",
+    "cik": "0000773840",
+    "sic_code": "3724",
+    "sektor_industri": "Aircraft Engines & Engine Parts",
+    "lokasi": "CHARLOTTE, NC",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/773840/000182149826000001/xslF345X06/wk-form4_1796333328.xml",
+    "waktu_update": "2026-12-14 10:19:10",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "FDX",
+    "nama_perusahaan": "FEDEX CORP",
+    "cik": "0001048911",
+    "sic_code": "4513",
+    "sektor_industri": "Air Courier Services",
+    "lokasi": "MEMPHIS, TN",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-04",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926134827/tm2631206d1_8k.htm",
+    "waktu_update": "2026-12-14 10:19:11",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "CI",
+    "nama_perusahaan": "Cigna Group",
+    "cik": "0001739940",
+    "sic_code": "6324",
+    "sektor_industri": "Hospital & Medical Service Plans",
+    "lokasi": "BLOOMFIELD, CT",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-11",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047735/ci-20261211.htm",
+    "waktu_update": "2026-12-14 10:19:11",
+    "kompetitor_sejenis": [
+      "UNH",
+      "ELV",
+      "HUM"
+    ]
+  },
+  {
+    "ticker": "GM",
+    "nama_perusahaan": "General Motors Co",
+    "cik": "0001467858",
+    "sic_code": "3711",
+    "sektor_industri": "Motor Vehicles & Passenger Car Bodies",
+    "lokasi": "DETROIT, MI",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-30",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1467858/000154365526000011/xslF345X06/wk-form4_1796074026.xml",
+    "waktu_update": "2026-12-14 10:19:12",
+    "kompetitor_sejenis": [
+      "TSLA",
+      "F"
+    ]
+  },
+  {
+    "ticker": "SLB",
+    "nama_perusahaan": "SLB LIMITED/NV",
+    "cik": "0000087347",
+    "sic_code": "1389",
+    "sektor_industri": "Oil & Gas Field Services, NEC",
+    "lokasi": "HOUSTON, TX",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-02",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/87347/000008734726000136/xslF345X06/form4.xml",
+    "waktu_update": "2026-12-14 10:19:13",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "COR",
+    "nama_perusahaan": "Cencora, Inc.",
+    "cik": "0001140859",
+    "sic_code": "5122",
+    "sektor_industri": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+    "lokasi": "CONSHOHOCKEN, PA",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-11-24",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/1140859/000188264126000016/xslF345X06/wk-form4_1795554077.xml",
+    "waktu_update": "2026-12-14 10:19:14",
+    "kompetitor_sejenis": [
+      "MCK",
+      "CAH"
+    ]
+  },
+  {
+    "ticker": "CAH",
+    "nama_perusahaan": "CARDINAL HEALTH INC",
+    "cik": "0000721371",
+    "sic_code": "5122",
+    "sektor_industri": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+    "lokasi": "DUBLIN, OH",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/721371/000194263926000004/xslF345X06/wk-form4_1796332294.xml",
+    "waktu_update": "2026-12-14 10:19:14",
+    "kompetitor_sejenis": [
+      "MCK",
+      "COR"
+    ]
+  },
+  {
+    "ticker": "NKE",
+    "nama_perusahaan": "NIKE, Inc.",
+    "cik": "0000320187",
+    "sic_code": "3021",
+    "sektor_industri": "Rubber & Plastics Footwear",
+    "lokasi": "BEAVERTON, OR",
+    "laporan_terbaru": "11-K",
+    "tanggal_lapor": "2026-11-23",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000216/nke-20261123.htm",
+    "waktu_update": "2026-12-14 10:19:15",
+    "kompetitor_sejenis": [
+      "Tidak ada di daftar"
+    ]
+  },
+  {
+    "ticker": "HUM",
+    "nama_perusahaan": "HUMANA INC",
+    "cik": "0000049071",
+    "sic_code": "6324",
+    "sektor_industri": "Hospital & Medical Service Plans",
+    "lokasi": "LOUISVILLE, KY",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-01",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm",
+    "waktu_update": "2026-12-14 10:19:16",
+    "kompetitor_sejenis": [
+      "UNH",
+      "ELV",
+      "CI"
+    ]
+  },
+  {
+    "ticker": "F",
+    "nama_perusahaan": "FORD MOTOR CO",
+    "cik": "0000037996",
+    "sic_code": "3711",
+    "sektor_industri": "Motor Vehicles & Passenger Car Bodies",
+    "lokasi": "DEARBORN, MI",
+    "laporan_terbaru": "4",
+    "tanggal_lapor": "2026-12-03",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000219/xslF345X06/wk-form4_1796333696.xml",
+    "waktu_update": "2026-12-14 10:19:16",
+    "kompetitor_sejenis": [
+      "TSLA",
+      "GM"
+    ]
+  },
+  {
+    "ticker": "HPQ",
+    "nama_perusahaan": "HP INC",
+    "cik": "0000047217",
+    "sic_code": "3570",
+    "sektor_industri": "Computer & office Equipment",
+    "lokasi": "PALO ALTO, CA",
+    "laporan_terbaru": "8-K",
+    "tanggal_lapor": "2026-12-10",
+    "link_resmi_sec": "https://www.sec.gov/Archives/edgar/data/47217/000114036126047696/ef20087471_8k.htm",
+    "waktu_update": "2026-12-14 10:19:17",
+    "kompetitor_sejenis": [
+      "IBM"
+    ]
+  }
+]
