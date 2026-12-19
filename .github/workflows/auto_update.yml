@@ -19,9 +19,10 @@ jobs:
       - run: python update_500.py
       - run: python update_global.py
       - run: python vigilant_intelligence.py
+      - run: python vigilant_alerts.py
       - run: |
           git config user.name "VigilantAI Bot"
           git config user.email "bot@vigilantai.com"
-          git add vigilant_feed.json vigilant_feed.csv vigilant_global.json vigilant_12_intelligence.json
-          git commit -m "Update otomatis data SEC, Global & 12-Layer Intelligence" || exit 0
+          git add vigilant_feed.json vigilant_feed.csv vigilant_global.json vigilant_12_intelligence.json vigilant_alerts.json
+          git commit -m "Update otomatis semua 4 feed VigilantAI" || exit 0
           git push
