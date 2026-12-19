@@ -1,0 +1,868 @@
+{
+  "sistem": "VigilantAI Early-Warning Radar",
+  "total_alert_aktif": 291,
+  "waktu_update": "2026-12-19 08:35:58",
+  "daftar_peringatan": [
+    {
+      "alert_id": "AAPL-2026-12-17-4",
+      "ticker": "AAPL",
+      "nama_perusahaan": "Apple Inc.",
+      "sektor": "Electronic Computers",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "DELL"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "GOOGL-2026-12-17-4",
+      "ticker": "GOOGL",
+      "nama_perusahaan": "Alphabet Inc.",
+      "sektor": "Services-Computer Programming, Data Processing, Etc.",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "META",
+        "APP"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "MSFT-2026-12-15-4",
+      "ticker": "MSFT",
+      "nama_perusahaan": "MICROSOFT CORP",
+      "sektor": "Services-Prepackaged Software",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-15",
+      "kompetitor_terdampak": [
+        "PLTR",
+        "ORCL",
+        "CRWD",
+        "SAP",
+        "SHOP"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "NVDA-2026-12-16-4",
+      "ticker": "NVDA",
+      "nama_perusahaan": "NVIDIA CORP",
+      "sektor": "Semiconductors & Related Devices",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-16",
+      "kompetitor_terdampak": [
+        "AVGO",
+        "SKHY",
+        "MU",
+        "AMD",
+        "INTC"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "AMZN-2026-12-04-8-K",
+      "ticker": "AMZN",
+      "nama_perusahaan": "AMAZON COM INC",
+      "sektor": "Retail-Catalog & Mail-Order Houses",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-12-04",
+      "kompetitor_terdampak": [
+        "CPNG"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "META-2026-12-16-4",
+      "ticker": "META",
+      "nama_perusahaan": "Meta Platforms, Inc.",
+      "sektor": "Services-Computer Programming, Data Processing, Etc.",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-16",
+      "kompetitor_terdampak": [
+        "GOOGL",
+        "APP"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "AVGO-2026-12-17-4",
+      "ticker": "AVGO",
+      "nama_perusahaan": "Broadcom Inc.",
+      "sektor": "Semiconductors & Related Devices",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "NVDA",
+        "SKHY",
+        "MU",
+        "AMD",
+        "INTC"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000098/xslF345X06/wk-form4_1797550225.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "TSLA-2026-12-18-4",
+      "ticker": "TSLA",
+      "nama_perusahaan": "Tesla, Inc.",
+      "sektor": "Motor Vehicles & Passenger Car Bodies",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-18",
+      "kompetitor_terdampak": [
+        "TM",
+        "RACE",
+        "GM",
+        "PCAR",
+        "F"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "LLY-2026-12-07-8-K",
+      "ticker": "LLY",
+      "nama_perusahaan": "ELI LILLY & Co",
+      "sektor": "Pharmaceutical Preparations",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-12-07",
+      "kompetitor_terdampak": [
+        "JNJ",
+        "ABBV",
+        "MRK",
+        "NVS",
+        "AZN"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "BRK-B-2026-12-18-4",
+      "ticker": "BRK-B",
+      "nama_perusahaan": "BERKSHIRE HATHAWAY INC",
+      "sektor": "Fire, Marine & Casualty Insurance",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-18",
+      "kompetitor_terdampak": [
+        "CB",
+        "PGR",
+        "TKOMY",
+        "TRV",
+        "ALL"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "WMT-2026-12-18-4",
+      "ticker": "WMT",
+      "nama_perusahaan": "Walmart Inc.",
+      "sektor": "Retail-Variety Stores",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-18",
+      "kompetitor_terdampak": [
+        "COST",
+        "TGT",
+        "DG"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/xslF345X06/wk-form4_1797632477.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "V-2026-12-14-4",
+      "ticker": "V",
+      "nama_perusahaan": "VISA INC.",
+      "sektor": "Services-Business Services, NEC",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-14",
+      "kompetitor_terdampak": [
+        "MA",
+        "BABA",
+        "ACN",
+        "UBER",
+        "PDD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000172/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "AMD-2026-12-17-4",
+      "ticker": "AMD",
+      "nama_perusahaan": "ADVANCED MICRO DEVICES INC",
+      "sektor": "Semiconductors & Related Devices",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "NVDA",
+        "AVGO",
+        "SKHY",
+        "MU",
+        "INTC"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/xslF345X06/wk-form4_1797542491.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "XOM-2026-12-17-4",
+      "ticker": "XOM",
+      "nama_perusahaan": "ExxonMobil Holdings Corp",
+      "sektor": "Petroleum Refining",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "CVX",
+        "COP",
+        "BP",
+        "MPC",
+        "VLO"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000056/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "MA-2026-12-04-4",
+      "ticker": "MA",
+      "nama_perusahaan": "Mastercard Inc",
+      "sektor": "Services-Business Services, NEC",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-04",
+      "kompetitor_terdampak": [
+        "V",
+        "BABA",
+        "ACN",
+        "UBER",
+        "PDD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/xslF345X06/wk-form4_1796419142.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "ABBV-2026-11-18-4",
+      "ticker": "ABBV",
+      "nama_perusahaan": "AbbVie Inc.",
+      "sektor": "Pharmaceutical Preparations",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-11-18",
+      "kompetitor_terdampak": [
+        "LLY",
+        "JNJ",
+        "MRK",
+        "NVS",
+        "AZN"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1551152/000156354526000006/xslF345X06/form4-11182026_051108.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "COST-2026-12-17-4",
+      "ticker": "COST",
+      "nama_perusahaan": "COSTCO WHOLESALE CORP /NEW",
+      "sektor": "Retail-Variety Stores",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "WMT",
+        "TGT",
+        "DG"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "CSCO-2026-12-17-4",
+      "ticker": "CSCO",
+      "nama_perusahaan": "CISCO SYSTEMS, INC.",
+      "sektor": "Computer Communications Equipment",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "ANET"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/858877/000106804526000002/xslF345X06/wk-form4_1797543908.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "PLTR-2026-12-17-4",
+      "ticker": "PLTR",
+      "nama_perusahaan": "Palantir Technologies Inc.",
+      "sektor": "Services-Prepackaged Software",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "MSFT",
+        "ORCL",
+        "CRWD",
+        "SAP",
+        "SHOP"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "KO-2026-12-14-8-K",
+      "ticker": "KO",
+      "nama_perusahaan": "COCA COLA CO",
+      "sektor": "Beverages",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-12-14",
+      "kompetitor_terdampak": [
+        "PEP",
+        "DEO",
+        "KDP",
+        "ABEV"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "CVX-2026-12-02-4",
+      "ticker": "CVX",
+      "nama_perusahaan": "CHEVRON CORP",
+      "sektor": "Petroleum Refining",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-02",
+      "kompetitor_terdampak": [
+        "XOM",
+        "COP",
+        "BP",
+        "MPC",
+        "VLO"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000210/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "PG-2026-12-10-4",
+      "ticker": "PG",
+      "nama_perusahaan": "PROCTER & GAMBLE Co",
+      "sektor": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-10",
+      "kompetitor_terdampak": [
+        "UL",
+        "ECL"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000290/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "HD-2026-11-25-4",
+      "ticker": "HD",
+      "nama_perusahaan": "HOME DEPOT, INC.",
+      "sektor": "Retail-Lumber & Other Building Materials Dealers",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-11-25",
+      "kompetitor_terdampak": [
+        "LOW"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/xslF345X06/wk-form4_1795641486.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "GE-2026-12-11-4",
+      "ticker": "GE",
+      "nama_perusahaan": "GENERAL ELECTRIC CO",
+      "sektor": "Electronic & Other Electrical Equipment (No Computer Equip)",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-11",
+      "kompetitor_terdampak": [
+        "GEV",
+        "EMR",
+        "OTIS"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/40545/000120524726000012/xslF345X06/wk-form4_1796990665.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "UNH-2026-12-17-4",
+      "ticker": "UNH",
+      "nama_perusahaan": "UNITEDHEALTH GROUP INC",
+      "sektor": "Hospital & Medical Service Plans",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "ELV",
+        "CI",
+        "HUM",
+        "CNC"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000302/xslF345X06/wk-form4_1797543726.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "PM-2026-12-14-8-K",
+      "ticker": "PM",
+      "nama_perusahaan": "Philip Morris International Inc.",
+      "sektor": "Cigarettes",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-12-14",
+      "kompetitor_terdampak": [
+        "MO",
+        "BTI"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "ORCL-2026-12-15-10-Q",
+      "ticker": "ORCL",
+      "nama_perusahaan": "ORACLE CORP",
+      "sektor": "Services-Prepackaged Software",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 10-Q",
+      "tanggal_kejadian": "2026-12-15",
+      "kompetitor_terdampak": [
+        "MSFT",
+        "PLTR",
+        "CRWD",
+        "SAP",
+        "SHOP"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "RTX-2026-11-17-4",
+      "ticker": "RTX",
+      "nama_perusahaan": "RTX Corp",
+      "sektor": "Aircraft Engines & Engine Parts",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-11-17",
+      "kompetitor_terdampak": [
+        "HON",
+        "HONA",
+        "HEI"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/101829/000122520826009034/xslF345X06/doc4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "TMO-2026-12-09-4",
+      "ticker": "TMO",
+      "nama_perusahaan": "THERMO FISHER SCIENTIFIC INC.",
+      "sektor": "Measuring & Controlling Devices, NEC",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-09",
+      "kompetitor_terdampak": [
+        "ROK"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/xslF345X06/wk-form4_1796853947.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "AMGN-2026-11-25-4",
+      "ticker": "AMGN",
+      "nama_perusahaan": "AMGEN INC",
+      "sektor": "Biological Products, (No Diagnostic Substances)",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-11-25",
+      "kompetitor_terdampak": [
+        "GILD",
+        "MRNA",
+        "ARGX",
+        "BIIB",
+        "RVMD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000168/xslF345X06/form4.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "CAT-2026-11-30-4",
+      "ticker": "CAT",
+      "nama_perusahaan": "CATERPILLAR INC",
+      "sektor": "Construction Machinery & Equip",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-11-30",
+      "kompetitor_terdampak": [
+        "Belum ada di daftar"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/18230/000110465926132719/xslF345X06/tm2630771-3_4seq1.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "TM-2026-12-16-4",
+      "ticker": "TM",
+      "nama_perusahaan": "TOYOTA MOTOR CORP/",
+      "sektor": "Motor Vehicles & Passenger Car Bodies",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-16",
+      "kompetitor_terdampak": [
+        "TSLA",
+        "RACE",
+        "GM",
+        "PCAR",
+        "F"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1094517/000094787126001107/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "IBM-2026-12-11-4",
+      "ticker": "IBM",
+      "nama_perusahaan": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "sektor": "Computer & office Equipment",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-11",
+      "kompetitor_terdampak": [
+        "HPE"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/51143/000187541526000006/xslF345X06/primarydocument.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "TXN-2026-12-18-4",
+      "ticker": "TXN",
+      "nama_perusahaan": "TEXAS INSTRUMENTS INC",
+      "sektor": "Semiconductors & Related Devices",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-18",
+      "kompetitor_terdampak": [
+        "NVDA",
+        "AVGO",
+        "SKHY",
+        "MU",
+        "AMD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000182/xslF345X06/wk-form4_1797628674.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "AMAT-2026-12-14-4",
+      "ticker": "AMAT",
+      "nama_perusahaan": "APPLIED MATERIALS INC /DE",
+      "sektor": "Semiconductors & Related Devices",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-14",
+      "kompetitor_terdampak": [
+        "NVDA",
+        "AVGO",
+        "SKHY",
+        "MU",
+        "AMD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/6951/000162828026079052/xslF345X06/wk-form4_1797296350.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "NFLX-2026-12-02-4",
+      "ticker": "NFLX",
+      "nama_perusahaan": "NETFLIX INC",
+      "sektor": "Services-Video Tape Rental",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-02",
+      "kompetitor_terdampak": [
+        "Belum ada di daftar"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "ANET-2026-12-18-4",
+      "ticker": "ANET",
+      "nama_perusahaan": "Arista Networks, Inc.",
+      "sektor": "Computer Communications Equipment",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-18",
+      "kompetitor_terdampak": [
+        "CSCO"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000336/xslF345X06/edgardoc.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "LRCX-2026-11-23-4",
+      "ticker": "LRCX",
+      "nama_perusahaan": "LAM RESEARCH CORP",
+      "sektor": "Special Industry Machinery, NEC",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-11-23",
+      "kompetitor_terdampak": [
+        "ASML"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/707549/000211360126000006/xslF345X06/wk-form4_1795469616.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "DIS-2026-12-17-4",
+      "ticker": "DIS",
+      "nama_perusahaan": "Walt Disney Co",
+      "sektor": "Services-Miscellaneous Amusement & Recreation",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "Belum ada di daftar"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080171/xslF345X06/wk-form4_1797548727.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "DELL-2026-12-14-4",
+      "ticker": "DELL",
+      "nama_perusahaan": "Dell Technologies Inc.",
+      "sektor": "Electronic Computers",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-14",
+      "kompetitor_terdampak": [
+        "AAPL"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1571996/000208180226000014/xslF345X06/wk-form4_1797282498.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "AXP-2026-12-15-8-K",
+      "ticker": "AXP",
+      "nama_perusahaan": "AMERICAN EXPRESS CO",
+      "sektor": "Finance Services",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-12-15",
+      "kompetitor_terdampak": [
+        "NU"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/axp-20261215.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "VZ-2026-12-04-4",
+      "ticker": "VZ",
+      "nama_perusahaan": "VERIZON COMMUNICATIONS INC",
+      "sektor": "Telephone Communications (No Radiotelephone)",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-04",
+      "kompetitor_terdampak": [
+        "T",
+        "NPPXF",
+        "AMX",
+        "FNCTF",
+        "SCMWY"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/732712/000195002726000059/xslF345X06/wk-form4_1796413446.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "MCD-2026-11-17-8-K",
+      "ticker": "MCD",
+      "nama_perusahaan": "MCDONALDS CORP",
+      "sektor": "Retail-Eating  Places",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-11-17",
+      "kompetitor_terdampak": [
+        "CMG",
+        "YUM",
+        "QSR"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/63908/000110465926129050/tm2630018d1_8k.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "GEV-2026-12-15-4",
+      "ticker": "GEV",
+      "nama_perusahaan": "GE Vernova Inc.",
+      "sektor": "Electronic & Other Electrical Equipment (No Computer Equip)",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-15",
+      "kompetitor_terdampak": [
+        "GE",
+        "EMR",
+        "OTIS"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/xslF345X06/wk-form4_1797371438.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "PEP-2026-12-03-4",
+      "ticker": "PEP",
+      "nama_perusahaan": "PEPSICO INC",
+      "sektor": "Beverages",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-03",
+      "kompetitor_terdampak": [
+        "KO",
+        "DEO",
+        "KDP",
+        "ABEV"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077072/xslF345X06/wk-form4_1796331867.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "WELL-2026-12-16-4",
+      "ticker": "WELL",
+      "nama_perusahaan": "WELLTOWER INC.",
+      "sektor": "Real Estate Investment Trusts",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-16",
+      "kompetitor_terdampak": [
+        "PLD",
+        "EQIX",
+        "AMT",
+        "SPG",
+        "DLR"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/766704/000119312526499558/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "ABT-2026-12-16-4",
+      "ticker": "ABT",
+      "nama_perusahaan": "ABBOTT LABORATORIES",
+      "sektor": "Pharmaceutical Preparations",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-16",
+      "kompetitor_terdampak": [
+        "LLY",
+        "JNJ",
+        "ABBV",
+        "MRK",
+        "NVS"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000014/xslF345X06/form4-12162026_101232.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "KLAC-2026-12-18-4",
+      "ticker": "KLAC",
+      "nama_perusahaan": "KLA CORP",
+      "sektor": "Optical Instruments & Lenses",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-18",
+      "kompetitor_terdampak": [
+        "COHR"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/319201/000119312526503289/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "TMUS-2026-12-14-4",
+      "ticker": "TMUS",
+      "nama_perusahaan": "T-Mobile US, Inc.",
+      "sektor": "Radiotelephone Communications",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-14",
+      "kompetitor_terdampak": [
+        "DTEGY",
+        "CHT",
+        "VOD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000140/xslF345X06/wk-form4_1797292713.xml",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    },
+    {
+      "alert_id": "DE-2026-12-17-10-K",
+      "ticker": "DE",
+      "nama_perusahaan": "DEERE & CO",
+      "sektor": "Farm Machinery & Equipment",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 10-K",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "Belum ada di daftar"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+      "waktu_deteksi": "2026-12-19 08:35:58"
+    }
+  ]
+}
