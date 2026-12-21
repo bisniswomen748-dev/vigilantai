@@ -1,7 +1,7 @@
 {
   "sistem": "VigilantAI Early-Warning Radar",
-  "total_alert_aktif": 290,
-  "waktu_update": "2026-12-21 20:40:57",
+  "total_alert_aktif": 279,
+  "waktu_update": "2026-12-21 22:41:30",
   "daftar_peringatan": [
     {
       "alert_id": "AAPL-2026-12-17-4",
@@ -16,7 +16,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "GOOGL-2026-12-17-4",
@@ -32,7 +32,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "MSFT-2026-12-15-4",
@@ -51,7 +51,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "NVDA-2026-12-16-4",
@@ -70,7 +70,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "AMZN-2026-12-04-8-K",
@@ -85,42 +85,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
-    },
-    {
-      "alert_id": "META-2026-12-16-4",
-      "ticker": "META",
-      "nama_perusahaan": "Meta Platforms, Inc.",
-      "sektor": "Services-Computer Programming, Data Processing, Etc.",
-      "urgensi": "HIGH SIGNAL",
-      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
-      "tanggal_kejadian": "2026-12-16",
-      "kompetitor_terdampak": [
-        "GOOGL",
-        "APP"
-      ],
-      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
-      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/xslF345X06/ownership.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
-    },
-    {
-      "alert_id": "AVGO-2026-12-17-4",
-      "ticker": "AVGO",
-      "nama_perusahaan": "Broadcom Inc.",
-      "sektor": "Semiconductors & Related Devices",
-      "urgensi": "HIGH SIGNAL",
-      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
-      "tanggal_kejadian": "2026-12-17",
-      "kompetitor_terdampak": [
-        "NVDA",
-        "SKHY",
-        "MU",
-        "AMD",
-        "INTC"
-      ],
-      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
-      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000098/xslF345X06/wk-form4_1797550225.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "TSLA-2026-12-18-4",
@@ -139,7 +104,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "LLY-2026-12-07-8-K",
@@ -158,26 +123,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
-    },
-    {
-      "alert_id": "BRK-B-2026-12-18-4",
-      "ticker": "BRK-B",
-      "nama_perusahaan": "BERKSHIRE HATHAWAY INC",
-      "sektor": "Fire, Marine & Casualty Insurance",
-      "urgensi": "HIGH SIGNAL",
-      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
-      "tanggal_kejadian": "2026-12-18",
-      "kompetitor_terdampak": [
-        "CB",
-        "PGR",
-        "TKOMY",
-        "TRV",
-        "ALL"
-      ],
-      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
-      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "WMT-2026-12-18-4",
@@ -194,7 +140,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/xslF345X06/wk-form4_1797632477.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "V-2026-12-14-4",
@@ -213,7 +159,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000172/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "AMD-2026-12-17-4",
@@ -232,7 +178,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/xslF345X06/wk-form4_1797542491.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "XOM-2026-12-17-4",
@@ -251,7 +197,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000056/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "MA-2026-12-04-4",
@@ -270,7 +216,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/xslF345X06/wk-form4_1796419142.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "ABBV-2026-11-18-4",
@@ -289,7 +235,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1551152/000156354526000006/xslF345X06/form4-11182026_051108.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "COST-2026-12-17-4",
@@ -306,22 +252,22 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
-      "alert_id": "CSCO-2026-12-17-4",
+      "alert_id": "CSCO-2026-12-21-4",
       "ticker": "CSCO",
       "nama_perusahaan": "CISCO SYSTEMS, INC.",
       "sektor": "Computer Communications Equipment",
       "urgensi": "HIGH SIGNAL",
       "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
-      "tanggal_kejadian": "2026-12-17",
+      "tanggal_kejadian": "2026-12-21",
       "kompetitor_terdampak": [
         "ANET"
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
-      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/858877/000106804526000002/xslF345X06/wk-form4_1797543908.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000220/xslF345X06/wk-form4_1797888382.xml",
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "PLTR-2026-12-17-4",
@@ -340,7 +286,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "KO-2026-12-14-8-K",
@@ -358,7 +304,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "CVX-2026-12-02-4",
@@ -377,7 +323,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000210/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "PG-2026-12-21-4",
@@ -393,7 +339,22 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000301/xslF345X06/form4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
+    },
+    {
+      "alert_id": "PANW-2026-12-21-4",
+      "ticker": "PANW",
+      "nama_perusahaan": "Palo Alto Networks Inc",
+      "sektor": "Computer Peripheral Equipment, NEC",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-21",
+      "kompetitor_terdampak": [
+        "FTNT"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057677/xslF345X06/ownership.xml",
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "HD-2026-11-25-4",
@@ -408,7 +369,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/xslF345X06/wk-form4_1795641486.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "GE-2026-12-11-4",
@@ -425,7 +386,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/40545/000120524726000012/xslF345X06/wk-form4_1796990665.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "UNH-2026-12-17-4",
@@ -443,7 +404,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000302/xslF345X06/wk-form4_1797543726.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "PM-2026-12-14-8-K",
@@ -459,7 +420,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "ORCL-2026-12-15-10-Q",
@@ -478,7 +439,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "RTX-2026-11-17-4",
@@ -495,7 +456,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/101829/000122520826009034/xslF345X06/doc4.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "TMO-2026-12-09-4",
@@ -510,7 +471,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/xslF345X06/wk-form4_1796853947.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "AMGN-2026-12-21-8-K",
@@ -529,7 +490,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-20261219.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "CAT-2026-11-30-4",
@@ -544,7 +505,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/18230/000110465926132719/xslF345X06/tm2630771-3_4seq1.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "TM-2026-12-16-4",
@@ -563,22 +524,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1094517/000094787126001107/xslF345X06/ownership.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
-    },
-    {
-      "alert_id": "IBM-2026-12-11-4",
-      "ticker": "IBM",
-      "nama_perusahaan": "INTERNATIONAL BUSINESS MACHINES CORP",
-      "sektor": "Computer & office Equipment",
-      "urgensi": "HIGH SIGNAL",
-      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
-      "tanggal_kejadian": "2026-12-11",
-      "kompetitor_terdampak": [
-        "HPE"
-      ],
-      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
-      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/51143/000187541526000006/xslF345X06/primarydocument.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "TXN-2026-12-18-4",
@@ -597,7 +543,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000182/xslF345X06/wk-form4_1797628674.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "AMAT-2026-12-14-4",
@@ -616,7 +562,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/6951/000162828026079052/xslF345X06/wk-form4_1797296350.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "NFLX-2026-12-02-4",
@@ -631,22 +577,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
-    },
-    {
-      "alert_id": "ANET-2026-12-18-4",
-      "ticker": "ANET",
-      "nama_perusahaan": "Arista Networks, Inc.",
-      "sektor": "Computer Communications Equipment",
-      "urgensi": "HIGH SIGNAL",
-      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
-      "tanggal_kejadian": "2026-12-18",
-      "kompetitor_terdampak": [
-        "CSCO"
-      ],
-      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
-      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000336/xslF345X06/edgardoc.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "LRCX-2026-11-23-4",
@@ -661,7 +592,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/707549/000211360126000006/xslF345X06/wk-form4_1795469616.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "DIS-2026-12-17-4",
@@ -676,7 +607,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080171/xslF345X06/wk-form4_1797548727.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "DELL-2026-12-21-4",
@@ -691,7 +622,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1571996/000121558826000006/xslF345X06/wk-form4_1797856754.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "AXP-2026-12-15-8-K",
@@ -706,7 +637,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/axp-20261215.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "VZ-2026-12-21-4",
@@ -725,7 +656,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/732712/000211110326000051/xslF345X06/wk-form4_1797876112.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "MCD-2026-11-17-8-K",
@@ -742,7 +673,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/63908/000110465926129050/tm2630018d1_8k.htm",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "GEV-2026-12-15-4",
@@ -759,7 +690,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/xslF345X06/wk-form4_1797371438.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "PEP-2026-12-03-4",
@@ -777,7 +708,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077072/xslF345X06/wk-form4_1796331867.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "WELL-2026-12-16-4",
@@ -796,7 +727,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/766704/000119312526499558/xslF345X06/ownership.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "ABT-2026-12-16-4",
@@ -815,7 +746,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000014/xslF345X06/form4-12162026_101232.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "KLAC-2026-12-18-4",
@@ -830,7 +761,7 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/319201/000119312526503289/xslF345X06/ownership.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "TMUS-2026-12-14-4",
@@ -847,7 +778,22 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000140/xslF345X06/wk-form4_1797292713.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
+    },
+    {
+      "alert_id": "DE-2026-12-21-8-K",
+      "ticker": "DE",
+      "nama_perusahaan": "DEERE & CO",
+      "sektor": "Farm Machinery & Equipment",
+      "urgensi": "CRITICAL ALERT",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 8-K",
+      "tanggal_kejadian": "2026-12-21",
+      "kompetitor_terdampak": [
+        "Belum ada di daftar"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/315189/000110465926139614/de-20261221x8k.htm",
+      "waktu_deteksi": "2026-12-21 22:41:30"
     },
     {
       "alert_id": "UNP-2026-12-11-4",
@@ -865,7 +811,63 @@
       ],
       "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
       "bukti_sec": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000337/xslF345X06/edgardoc.xml",
-      "waktu_deteksi": "2026-12-21 20:40:57"
+      "waktu_deteksi": "2026-12-21 22:41:30"
+    },
+    {
+      "alert_id": "QCOM-2026-12-21-4",
+      "ticker": "QCOM",
+      "nama_perusahaan": "QUALCOMM INC/DE",
+      "sektor": "Radio & Tv Broadcasting & Communications Equipment",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-21",
+      "kompetitor_terdampak": [
+        "MSI",
+        "UI",
+        "NOK",
+        "ERIC"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/xslF345X06/edgardoc.xml",
+      "waktu_deteksi": "2026-12-21 22:41:30"
+    },
+    {
+      "alert_id": "PFE-2026-12-17-4",
+      "ticker": "PFE",
+      "nama_perusahaan": "PFIZER INC",
+      "sektor": "Pharmaceutical Preparations",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-17",
+      "kompetitor_terdampak": [
+        "LLY",
+        "JNJ",
+        "ABBV",
+        "MRK",
+        "NVS"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/78003/000122520826009726/xslF345X06/doc4.xml",
+      "waktu_deteksi": "2026-12-21 22:41:30"
+    },
+    {
+      "alert_id": "ADI-2026-12-16-4",
+      "ticker": "ADI",
+      "nama_perusahaan": "ANALOG DEVICES INC",
+      "sektor": "Semiconductors & Related Devices",
+      "urgensi": "HIGH SIGNAL",
+      "jenis_sinyal": "Rilis Dokumen Resmi Form 4",
+      "tanggal_kejadian": "2026-12-16",
+      "kompetitor_terdampak": [
+        "NVDA",
+        "AVGO",
+        "SKHY",
+        "MU",
+        "AMD"
+      ],
+      "aksi_rekomendasi": "Tinjau dampak harga & posisi SKU pada sektor terkait",
+      "bukti_sec": "https://www.sec.gov/Archives/edgar/data/6281/000200911026000015/xslF345X06/wk-form4_1797456597.xml",
+      "waktu_deteksi": "2026-12-21 22:41:30"
     }
   ]
 }
