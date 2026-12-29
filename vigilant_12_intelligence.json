@@ -81,7 +81,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:45:57"
+      "waktu_analisis": "2026-12-29 22:36:07"
     },
     {
       "ticker": "GOOGL",
@@ -100,7 +100,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-      "waktu_analisis": "2026-12-29 20:45:58"
+      "waktu_analisis": "2026-12-29 22:36:08"
     },
     {
       "ticker": "MSFT",
@@ -139,7 +139,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:45:58"
+      "waktu_analisis": "2026-12-29 22:36:08"
     },
     {
       "ticker": "NVDA",
@@ -175,7 +175,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml",
-      "waktu_analisis": "2026-12-29 20:45:59"
+      "waktu_analisis": "2026-12-29 22:36:08"
     },
     {
       "ticker": "AMZN",
@@ -193,7 +193,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
-      "waktu_analisis": "2026-12-29 20:45:59"
+      "waktu_analisis": "2026-12-29 22:36:09"
     },
     {
       "ticker": "META",
@@ -212,7 +212,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml",
-      "waktu_analisis": "2026-12-29 20:46:00"
+      "waktu_analisis": "2026-12-29 22:36:11"
     },
     {
       "ticker": "AVGO",
@@ -248,7 +248,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/xslF345X06/wk-form4_1798070586.xml",
-      "waktu_analisis": "2026-12-29 20:46:01"
+      "waktu_analisis": "2026-12-29 22:36:11"
     },
     {
       "ticker": "TSLA",
@@ -272,7 +272,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml",
-      "waktu_analisis": "2026-12-29 20:46:01"
+      "waktu_analisis": "2026-12-29 22:36:11"
     },
     {
       "ticker": "LLY",
@@ -310,7 +310,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/59478/000126238826000025/xslF345X06/wk-form4_1797977920.xml",
-      "waktu_analisis": "2026-12-29 20:46:02"
+      "waktu_analisis": "2026-12-29 22:36:12"
     },
     {
       "ticker": "BRK-B",
@@ -336,7 +336,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505727/xslF345X06/ownership.xml",
-      "waktu_analisis": "2026-12-29 20:46:02"
+      "waktu_analisis": "2026-12-29 22:36:12"
     },
     {
       "ticker": "WMT",
@@ -345,8 +345,8 @@
       "pendapatan_resmi_usd": 188835000000,
       "total_aset_usd": 311615000000,
       "periode_fakta_keuangan": "10-Q (2026-10-31)",
-      "aktivitas_terbaru": "Form 4 (2026-12-18)",
-      "sinyal_strategis": "PANTAU EKSPANSI / AKTIVITAS ORANG DALAM",
+      "aktivitas_terbaru": "Form 144 (2026-12-29)",
+      "sinyal_strategis": "EVALUASI KINERJA KUARTALAN/TAHUNAN",
       "jumlah_kompetitor_sektor": 3,
       "indeks_tekanan_harga": "SEDANG",
       "daftar_kompetitor": [
@@ -355,8 +355,8 @@
         "DG"
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
-      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/xslF345X06/wk-form4_1797632477.xml",
-      "waktu_analisis": "2026-12-29 20:46:03"
+      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/104169/000195004726012705/xsl144X01/primary_doc.xml",
+      "waktu_analisis": "2026-12-29 22:36:13"
     },
     {
       "ticker": "SKHY",
@@ -392,7 +392,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526508936/d157104d6k.htm",
-      "waktu_analisis": "2026-12-29 20:46:04"
+      "waktu_analisis": "2026-12-29 22:36:13"
     },
     {
       "ticker": "JPM",
@@ -418,8 +418,8 @@
         "SHG"
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
-      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133530/ea0316688-01_424b2.htm",
-      "waktu_analisis": "2026-12-29 20:46:05"
+      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133626/ea0316881-01_424b2.htm",
+      "waktu_analisis": "2026-12-29 22:36:13"
     },
     {
       "ticker": "V",
@@ -448,7 +448,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000172/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:46:05"
+      "waktu_analisis": "2026-12-29 22:36:14"
     },
     {
       "ticker": "MU",
@@ -457,8 +457,8 @@
       "pendapatan_resmi_usd": 8440000000,
       "total_aset_usd": 265285000000,
       "periode_fakta_keuangan": "10-K (2018-08-30)",
-      "aktivitas_terbaru": "Form 4 (2026-12-23)",
-      "sinyal_strategis": "PANTAU EKSPANSI / AKTIVITAS ORANG DALAM",
+      "aktivitas_terbaru": "Form 144 (2026-12-29)",
+      "sinyal_strategis": "EVALUASI KINERJA KUARTALAN/TAHUNAN",
       "jumlah_kompetitor_sektor": 19,
       "indeks_tekanan_harga": "TINGGI (Kompetisi Ketat)",
       "daftar_kompetitor": [
@@ -483,8 +483,8 @@
         "ALAB"
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
-      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/xslF345X06/primarydocument.xml",
-      "waktu_analisis": "2026-12-29 20:46:06"
+      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/xsl144X01/primary_doc.xml",
+      "waktu_analisis": "2026-12-29 22:36:14"
     },
     {
       "ticker": "AMD",
@@ -520,7 +520,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/xslF345X06/wk-form4_1797542491.xml",
-      "waktu_analisis": "2026-12-29 20:46:06"
+      "waktu_analisis": "2026-12-29 22:36:14"
     },
     {
       "ticker": "XOM",
@@ -547,7 +547,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000056/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:46:07"
+      "waktu_analisis": "2026-12-29 22:36:15"
     },
     {
       "ticker": "JNJ",
@@ -585,7 +585,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/200406/000090445426000650/xslForm13F_X02/primary_doc.xml",
-      "waktu_analisis": "2026-12-29 20:46:07"
+      "waktu_analisis": "2026-12-29 22:36:15"
     },
     {
       "ticker": "MA",
@@ -614,7 +614,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/xslF345X06/wk-form4_1796419142.xml",
-      "waktu_analisis": "2026-12-29 20:46:08"
+      "waktu_analisis": "2026-12-29 22:36:15"
     },
     {
       "ticker": "ASML",
@@ -632,7 +632,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065952/asml-sx8posam2026.htm",
-      "waktu_analisis": "2026-12-29 20:46:08"
+      "waktu_analisis": "2026-12-29 22:36:16"
     },
     {
       "ticker": "ABBV",
@@ -670,7 +670,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1551152/000156354526000006/xslF345X06/form4-11182026_051108.xml",
-      "waktu_analisis": "2026-12-29 20:46:09"
+      "waktu_analisis": "2026-12-29 22:36:16"
     },
     {
       "ticker": "COST",
@@ -690,7 +690,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:46:10"
+      "waktu_analisis": "2026-12-29 22:36:17"
     },
     {
       "ticker": "CSCO",
@@ -708,7 +708,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000222/xslF345X06/wk-form4_1797975371.xml",
-      "waktu_analisis": "2026-12-29 20:46:10"
+      "waktu_analisis": "2026-12-29 22:36:17"
     },
     {
       "ticker": "PLTR",
@@ -747,7 +747,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml",
-      "waktu_analisis": "2026-12-29 20:46:11"
+      "waktu_analisis": "2026-12-29 22:36:18"
     },
     {
       "ticker": "KO",
@@ -768,7 +768,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
-      "waktu_analisis": "2026-12-29 20:46:12"
+      "waktu_analisis": "2026-12-29 22:36:18"
     },
     {
       "ticker": "CVX",
@@ -795,7 +795,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000229/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:46:12"
+      "waktu_analisis": "2026-12-29 22:36:19"
     },
     {
       "ticker": "PG",
@@ -814,7 +814,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000301/xslF345X06/form4.xml",
-      "waktu_analisis": "2026-12-29 20:46:13"
+      "waktu_analisis": "2026-12-29 22:36:19"
     },
     {
       "ticker": "PANW",
@@ -823,7 +823,7 @@
       "pendapatan_resmi_usd": 2273100000,
       "total_aset_usd": 49110000000,
       "periode_fakta_keuangan": "10-K (2018-07-31)",
-      "aktivitas_terbaru": "Form 4 (2026-12-21)",
+      "aktivitas_terbaru": "Form 4 (2026-12-29)",
       "sinyal_strategis": "PANTAU EKSPANSI / AKTIVITAS ORANG DALAM",
       "jumlah_kompetitor_sektor": 1,
       "indeks_tekanan_harga": "RENDAH (Niche/Dominan)",
@@ -831,8 +831,8 @@
         "FTNT"
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
-      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057677/xslF345X06/ownership.xml",
-      "waktu_analisis": "2026-12-29 20:46:14"
+      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226058601/xslF345X06/ownership.xml",
+      "waktu_analisis": "2026-12-29 22:36:20"
     },
     {
       "ticker": "HD",
@@ -850,7 +850,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/xslF345X06/wk-form4_1795641486.xml",
-      "waktu_analisis": "2026-12-29 20:46:14"
+      "waktu_analisis": "2026-12-29 22:36:20"
     },
     {
       "ticker": "MRK",
@@ -888,7 +888,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000259/xslF345X06/form3a.xml",
-      "waktu_analisis": "2026-12-29 20:46:15"
+      "waktu_analisis": "2026-12-29 22:36:20"
     },
     {
       "ticker": "GE",
@@ -908,7 +908,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/40545/000120524726000012/xslF345X06/wk-form4_1796990665.xml",
-      "waktu_analisis": "2026-12-29 20:46:16"
+      "waktu_analisis": "2026-12-29 22:36:21"
     },
     {
       "ticker": "UNH",
@@ -929,7 +929,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/xslF345X06/wk-form4_1797974450.xml",
-      "waktu_analisis": "2026-12-29 20:46:16"
+      "waktu_analisis": "2026-12-29 22:36:21"
     },
     {
       "ticker": "BAC",
@@ -955,8 +955,8 @@
         "SHG"
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
-      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/70858/000191870426040628/form424b2.htm",
-      "waktu_analisis": "2026-12-29 20:46:17"
+      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/70858/000191870426040651/form424b2.htm",
+      "waktu_analisis": "2026-12-29 22:36:22"
     },
     {
       "ticker": "NVS",
@@ -994,7 +994,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm",
-      "waktu_analisis": "2026-12-29 20:46:18"
+      "waktu_analisis": "2026-12-29 22:36:22"
     },
     {
       "ticker": "PCCYF",
@@ -1022,7 +1022,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1108329/000000000024007280/filename1.pdf",
-      "waktu_analisis": "2026-12-29 20:46:18"
+      "waktu_analisis": "2026-12-29 22:36:23"
     },
     {
       "ticker": "INTC",
@@ -1058,7 +1058,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000197/xslForm13F_X02/primary_doc.xml",
-      "waktu_analisis": "2026-12-29 20:46:19"
+      "waktu_analisis": "2026-12-29 22:36:23"
     },
     {
       "ticker": "PM",
@@ -1077,7 +1077,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm",
-      "waktu_analisis": "2026-12-29 20:46:20"
+      "waktu_analisis": "2026-12-29 22:36:23"
     },
     {
       "ticker": "AZN",
@@ -1115,7 +1115,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010717/a2171i.htm",
-      "waktu_analisis": "2026-12-29 20:46:20"
+      "waktu_analisis": "2026-12-29 22:36:24"
     },
     {
       "ticker": "ORCL",
@@ -1154,7 +1154,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "waktu_analisis": "2026-12-29 20:46:21"
+      "waktu_analisis": "2026-12-29 22:36:24"
     },
     {
       "ticker": "HSBC",
@@ -1172,7 +1172,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010875/a0027j.htm",
-      "waktu_analisis": "2026-12-29 20:46:22"
+      "waktu_analisis": "2026-12-29 22:36:25"
     },
     {
       "ticker": "SHEL",
@@ -1200,7 +1200,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326008268/f6k_122426.htm",
-      "waktu_analisis": "2026-12-29 20:46:22"
+      "waktu_analisis": "2026-12-29 22:36:25"
     },
     {
       "ticker": "RTX",
@@ -1220,7 +1220,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/101829/000122520826009034/xslF345X06/doc4.xml",
-      "waktu_analisis": "2026-12-29 20:46:23"
+      "waktu_analisis": "2026-12-29 22:36:25"
     },
     {
       "ticker": "TMO",
@@ -1238,7 +1238,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/xslF345X06/wk-form4_1796853947.xml",
-      "waktu_analisis": "2026-12-29 20:46:24"
+      "waktu_analisis": "2026-12-29 22:36:26"
     },
     {
       "ticker": "MS",
@@ -1247,7 +1247,7 @@
       "pendapatan_resmi_usd": 9743000000,
       "total_aset_usd": 1692027000000,
       "periode_fakta_keuangan": "10-Q (2015-06-30)",
-      "aktivitas_terbaru": "Form 424B2 (2026-12-29)",
+      "aktivitas_terbaru": "Form FWP (2026-12-29)",
       "sinyal_strategis": "EVALUASI KINERJA KUARTALAN/TAHUNAN",
       "jumlah_kompetitor_sektor": 6,
       "indeks_tekanan_harga": "SEDANG",
@@ -1260,8 +1260,8 @@
         "RJF"
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
-      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/895421/000183988226061893/ms20320_424b2-42820.htm",
-      "waktu_analisis": "2026-12-29 20:46:25"
+      "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/895421/000183988226061902/ms20320_fwp-42821.htm",
+      "waktu_analisis": "2026-12-29 22:36:26"
     },
     {
       "ticker": "AMGN",
@@ -1283,7 +1283,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-20261219.htm",
-      "waktu_analisis": "2026-12-29 20:46:26"
+      "waktu_analisis": "2026-12-29 22:36:27"
     },
     {
       "ticker": "RY",
@@ -1316,7 +1316,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1000275/000095010326019910/dp259257_fwp-wfceln442wof.htm",
-      "waktu_analisis": "2026-12-29 20:46:27"
+      "waktu_analisis": "2026-12-29 22:36:28"
     },
     {
       "ticker": "CAT",
@@ -1334,7 +1334,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/18230/000110465926140912/xslF345X06/tm2632801-3_4seq1.xml",
-      "waktu_analisis": "2026-12-29 20:46:27"
+      "waktu_analisis": "2026-12-29 22:36:28"
     },
     {
       "ticker": "TM",
@@ -1358,7 +1358,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1094517/000094787126001150/xslF345X06/ownership.xml",
-      "waktu_analisis": "2026-12-29 20:46:28"
+      "waktu_analisis": "2026-12-29 22:36:29"
     },
     {
       "ticker": "IBM",
@@ -1376,7 +1376,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/51143/000110465926139670/tm2631636-1_s3asr.htm",
-      "waktu_analisis": "2026-12-29 20:46:29"
+      "waktu_analisis": "2026-12-29 22:36:29"
     },
     {
       "ticker": "CRWD",
@@ -1415,7 +1415,7 @@
       ],
       "jaminan_akurasi": "99.9% Verified Official Filing (Zero-Estimation)",
       "bukti_dokumen_asli": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000033/xslF345X06/form4-12282026_081206.xml",
-      "waktu_analisis": "2026-12-29 20:46:29"
+      "waktu_analisis": "2026-12-29 22:36:29"
     }
   ]
 }
